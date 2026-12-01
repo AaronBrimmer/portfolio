@@ -90,6 +90,13 @@ section:last-of-type { border-bottom: none; }
 .feature img { border-radius: 6px; }
 .feature figcaption { margin-top: 0.5rem; }
 
+/* Spec list */
+.specs { margin: 1.5rem 0; border-top: 1px solid var(--line); }
+.specs div { display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.specs dt { color: var(--muted); }
+.specs dd { margin: 0; }
+@media (max-width: 520px) { .specs div { grid-template-columns: 1fr; gap: 0; } }
+
 /* Project cards */
 .projects {
   list-style: none;

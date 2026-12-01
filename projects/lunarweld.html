@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser Beam Welding in Space | Aaron Brimmer</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="site-name" href="../index.html">Aaron Brimmer</a>
+<nav>
+<a href="../index.html#about">Formlabs</a>
+<a href="../index.html#grad-school">Research</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#resume">Resume</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</header>
+<main>
+<a class="back" href="../index.html#projects">&larr; All projects</a>
+<article>
+<h1>Laser Beam Welding in Space</h1>
+<p><em>My graduate research at The Ohio State University: designing, flying, and modeling laser welding experiments in microgravity as part of the LUNARWELD (Laser Welding in Space) program.</em></p>
+<p><a class="button primary" href="http://rave.ohiolink.edu/etdc/view?acc_num=osu1776957381734822">Read my thesis on OhioLINK</a>
+<a class="button" href="https://www.nasa.gov/centers-and-facilities/marshall/nasa-to-transform-in-space-manufacturing-with-laser-beam-welding-collaboration/">NASA.gov article</a></p>
+
+<figure><img src="../images/7pLiQ8VXoS3J80L3q6PEAtlyig.webp" alt="Researchers floating during a parabolic flight with laser welding hardware"></figure>
+
+<h2>Why weld in space?</h2>
+<p>The next generation of space infrastructure, like large on-orbit truss structures, nuclear propulsion systems, and long-duration crewed vehicles and habitats, will need ways to be assembled and repaired in space that don't exist yet. Laser beam welding is a strong candidate. It's non-contact, needs no consumable electrodes or shielding gas, and produces low heat input, high penetration welds.</p>
+<p>The problem is that nobody really knows how laser welding behaves in microgravity, and there was no validated model to predict it. That gap is what my research set out to address.</p>
+
+<h2>My role</h2>
+<p>I worked as a Graduate Research Associate in the Welding Engineering program from January 2024 to May 2026, advised by Dr. Antonio Ramirez and Dr. Boyd Panton. The work was a mix of hardware design, flight operations, materials analysis, and simulation:</p>
+<ul>
+<li>Designed, built, and integrated a vacuum-capable laser processing testbed for parabolic flight, including repeatable fixturing, high thermal conductivity mounts, aviation-compliant electrical wiring, and a LabVIEW-based control and DAQ system.</li>
+<li>Engineered custom cryogenic cooling hardware to thermally condition samples inside a vacuum chamber.</li>
+<li>Managed two parabolic flight campaigns from initial paperwork through flight, including the full safety and risk analysis documents needed to fly within FAA guidelines.</li>
+<li>Prepared weld cross sections and analyzed them with optical and electron microscopy to study solidification structure, phase balance, weld shape, and defects.</li>
+<li>Built multi-physics computational fluid dynamics simulations of the laser welding process under different gravity levels.</li>
+<li>Presented regular updates to funding partners including NASA (Marshall and Langley) and the Air Force Research Laboratory.</li>
+<li>Supervised and mentored undergraduate researchers, capstone teams, and high school interns.</li>
+</ul>
+
+<figure><img src="../images/DYdDDNl1m4i3Hjg6xQ5vHdoiY.jpg" alt="Aaron Brimmer with the laser welding testbed" style="max-width: 420px"></figure>
+
+<h2>The thesis</h2>
+<p>My thesis, <a href="http://rave.ohiolink.edu/etdc/view?acc_num=osu1776957381734822"><em>Laser Beam Welding Under Variable Gravity: Experimental Investigation and Multi-Physics Modeling of Weld Behavior</em></a>, combined two investigations:</p>
+<ol>
+<li><strong>Flight experiments.</strong> Pulsed laser welds on Ti-6Al-4V made during parabolic flight at about 0.03g, compared against matching welds made on the ground at 1.0g. Welds were made at 600 W and 900 W peak power with a 1070 nm fiber laser and a 191 µm beam diameter.</li>
+<li><strong>Simulation.</strong> A multi-physics CFD model in FLOW-3D AM of pulsed laser welding on 316L stainless steel under variable gravity, using full temperature-dependent material properties from room temperature through vaporization.</li>
+</ol>
+
+<h3>What I found</h3>
+<ul>
+<li>Metal vapor gradually coated the laser's optical path during flights. This turned out to be a major confounding variable and limits how much the current flight data can say about gravity's effect on weld shape.</li>
+<li>The Ti-6Al-4V welds had a fully martensitic fusion zone in every gravity condition, with no microstructural differences that could be tied to gravity.</li>
+<li>In simulation, single pulses at low gravity produced a slightly deeper and wider fusion zone, which I attributed to the keyhole closing more slowly when gravity is weaker.</li>
+<li>The model also predicted gravity-dependent porosity trapping that lined up qualitatively with CT scans of the flight welds.</li>
+<li>A mass conservation issue in the commercial software kept the model from being fully validated within the scope of the thesis.</li>
+</ul>
+<p>Together, this work lays the experimental and computational groundwork for understanding pulsed laser welding in space, and identifies the technical barriers that still need to be solved before there's a validated predictive model.</p>
+
+<h2>Related work</h2>
+<p>During the summer of 2025 I interned in the EM32 Metals Manufacturing branch at NASA Marshall, where I built the initial prototype of a weld solidification payload bound for the International Space Station, ran CFD simulations of its test welds, and compiled a literature review of past in-space welding experiments.</p>
+<p>The LUNARWELD collaboration was featured on <a href="https://www.nasa.gov/centers-and-facilities/marshall/nasa-to-transform-in-space-manufacturing-with-laser-beam-welding-collaboration/">NASA.gov</a>. The <a href="thermal-pvd.html">thermal PVD system</a> I built at home was inspired by the metal vapor deposition I kept running into inside the laser welding chamber.</p>
+</article>
+</main>
+<footer><p><a href="../index.html#projects">&larr; All projects</a></p></footer>
+</body>
+</html>
