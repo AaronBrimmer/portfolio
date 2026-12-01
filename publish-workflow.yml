@@ -1,7 +1,3 @@
-# Publishes the site to GitHub Pages every time you change a file.
-# The first run also copies your images, videos and resume off Framer
-# (listed in framer-assets.txt) and saves them into this repository.
-
 name: Publish site
 
 on:
@@ -9,23 +5,20 @@ on:
     branches: [main]
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: aaronbrimmer-site
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Download any missing images from Framer
         run: |
@@ -36,6 +29,7 @@ jobs:
               curl -fsSL --retry 3 --create-dirs -o "$path" "$url" || echo "Could not download $path"
             fi
           done < framer-assets.txt
+          ls images | wc -l
 
       - name: Save downloaded images into the repository
         run: |
@@ -48,8 +42,20 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+
+      - uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: aaronbrimmer-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
