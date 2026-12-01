@@ -7,8 +7,18 @@
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<nav><a href="../index.html">Aaron Brimmer</a> <a href="../index.html#projects">Back to projects</a></nav>
+<header class="site-header">
+<a class="site-name" href="../index.html">Aaron Brimmer</a>
+<nav>
+<a href="../index.html#about">About</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#resume">Resume</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</header>
 <main>
+<a class="back" href="../index.html#projects">&larr; All projects</a>
+<article>
 <h1>Ground Tracking LED Longboard</h1>
 <p><em>Building a ground synchronized, configurable LED lit longboard that creates a "floating on light" effect.</em></p>
 <figure><img src="../images/Mp1rO5uRIRlgCpgbzqNCe86jw5E.png" alt=""></figure>
@@ -22,7 +32,8 @@
 <p>To accomplish this task, a few different modules had to be designed and built. The system hinges around a custom encoder built into one of the longboard wheels. Eight neodymium magnets of alternating polarity were glued into a custom printed assembly bolted securely to the wheel. A pair of hall effect sensors can then detect the rising and falling edges of each magnet to sense both speed (based on time between detections) and direction (based on the offset between the two sensors). This information is fed into an ESP8266 based microcontroller that reads the pulses and coordinates the movement of individually addressable LEDs on the bottom of the board. For user control, a button is used to cycle pre-programmed light patterns, a potentiometer controls brightness, and an OLED screen shows your measured speed, chosen light pattern, and brightness.</p>
 <figure><img src="../images/VipjgFXjSs5tCaYIfiovA1og5s.png" alt=""></figure>
 <figure><img src="../images/gAnOtHGtWvKx5Q69ATTf2LDKfvM.png" alt=""></figure>
+</article>
 </main>
-<footer><p><a href="../index.html#projects">Back to projects</a></p></footer>
+<footer><p><a href="../index.html#projects">&larr; All projects</a></p></footer>
 </body>
 </html>
