@@ -165,3 +165,34 @@ footer {
   .intro h1 { font-size: 2.2rem; }
   .site-header nav a { margin: 0 1rem 0 0; }
 }
+
+/* Project page extras: hero, stats, comparison table, photo rows, diagrams */
+.hero img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: 50% 55%; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 2rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.stats div { padding: 1rem 0.75rem 1rem 0; }
+.stats strong { display: block; font-family: var(--serif); font-size: 2rem; font-weight: normal; line-height: 1.2; color: var(--accent); }
+.stats span { font-size: 0.9rem; color: var(--muted); }
+
+.table-wrap { overflow-x: auto; margin: 1.5rem 0; }
+.compare { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid var(--line); }
+.compare th { font-weight: normal; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+/* Photos in a row share one height: set --r to each photo's width / height */
+.photo-row { display: flex; gap: 0.75rem; margin: 1.5rem 0; }
+.photo-row figure { flex: var(--r, 1) 1 0; min-width: 0; margin: 0; }
+.photo-row img { width: 100%; }
+figure.narrow { max-width: 560px; margin-left: auto; margin-right: auto; }
+.diagram img { background: #fff; border: 1px solid var(--line); padding: 0.75rem; }
+
+@media (max-width: 600px) {
+  .photo-row { flex-direction: column; }
+  .stats strong { font-size: 1.5rem; }
+}

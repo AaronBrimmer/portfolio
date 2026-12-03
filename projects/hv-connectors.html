@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DIY High Voltage Connectors | Aaron Brimmer</title>
+<link rel="stylesheet" href="../style.css">
+<script data-goatcounter="https://aaronbrimmer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+<a class="site-name" href="../index.html">Aaron Brimmer</a>
+<nav>
+<a href="../index.html#about">Formlabs</a>
+<a href="../index.html#grad-school">Research</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#resume">Resume</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</header>
+<main>
+<a class="back" href="../index.html#projects">&larr; All projects</a>
+<article>
+<h1>DIY High Voltage Connectors</h1>
+<p><em>Surplus lab supplies are cheap. Their connectors aren't.</em></p>
+
+<figure class="hero"><a href="../images/hv-acopian-p030hp2-connector-installed.jpg"><img src="../images/hv-acopian-p030hp2-connector-installed.jpg" width="1600" height="1200" alt="Clear knurled 3D printed connector with red high voltage wire plugged into the output of an Acopian power supply"></a>
+<figcaption>The finished Acopian connector, installed.</figcaption></figure>
+
+<div class="stats">
+<div><strong>3</strong><span>surplus HV supplies</span></div>
+<div><strong>&lt;$2</strong><span>per connector, vs. &gt;$50 new</span></div>
+<div><strong>&gt;30&nbsp;kV</strong><span>tested</span></div>
+</div>
+
+<p>One constant hurdle in my high voltage and high vacuum projects has been getting HV power supplies that are cheap, reliable, and safe. The usual advice is to buy old lab-grade supplies used: they are the safest and most reliable supplies around, and if you're lucky, cheap.</p>
+<p>I took that advice and came home from <a href="https://w1mx.mit.edu/flea-at-mit/">MIT Swapfest</a> with three of them. All three were exceptional deals, but none came with its proprietary HV output connector. Used connectors are hard to find, and new ones from the manufacturers cost more than $50 each. So I designed and built my own, keeping the cost as close to zero as I could.</p>
+
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>Supply</th><th>Output</th><th>Connector</th><th>Solution</th></tr></thead>
+<tbody>
+<tr><td><a href="#acopian">Acopian P030HP2</a></td><td>0&ndash;30 kV</td><td>5/8-24 thread, contact &gt;3" deep</td><td>Pen tube and brass contact</td></tr>
+<tr><td><a href="#glassman">Glassman PS/MK20P03.7</a></td><td>20 kV, 3.7 mA</td><td>Same style, contact even deeper</td><td>Reusable straw and brass contact</td></tr>
+<tr><td><a href="#power-designs">Power Designs 1556B</a></td><td>0&ndash;6 kV, 20 mA, &plusmn;</td><td>1-1/8-18 thread, female center pin</td><td>Turned brass pin, potted housing</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="acopian">Acopian P030HP2</h2>
+<p>I started with the Acopian because its connector looked the simplest, and because it is the nicest of the three supplies: finely adjustable all the way up to 30 kV.</p>
+<div class="photo-row">
+<figure style="--r:4.31"><a href="../images/hv-acopian-p030hp2-front.jpg"><img src="../images/hv-acopian-p030hp2-front.jpg" width="1600" height="371" alt="Front panel of the Acopian P030HP2"></a><figcaption>Front panel</figcaption></figure>
+</div>
+<div class="photo-row">
+<figure style="--r:2.91"><a href="../images/hv-acopian-p030hp2-rear.jpg"><img src="../images/hv-acopian-p030hp2-rear.jpg" width="1600" height="550" alt="Rear panel of the Acopian P030HP2"></a><figcaption>Rear panel</figcaption></figure>
+<figure style="--r:0.95"><a href="../images/hv-acopian-p030hp2-panel-mount-connector.jpg"><img src="../images/hv-acopian-p030hp2-panel-mount-connector.jpg" width="1522" height="1600" alt="Close-up of the Acopian panel-mount HV output connector"></a><figcaption>HV output</figcaption></figure>
+</div>
+<p>After some searching and measuring, I found that the outside of the connector is a standard mil-spec 5/8-24 thread. The contact, however, is buried more than 3 inches inside the housing. That is excellent for preventing accidental discharge, but it means no off-the-shelf plug will reach it, so it needed a custom design.</p>
+
+<h3>Design</h3>
+<p>The design is as simple and cheap as I could make it: a reclaimed pen tube, a salvaged brass pipe fitting, and resin 3D printed parts.</p>
+<figure class="diagram"><a href="../images/hv-acopian-p030hp2-diagram.png"><img src="../images/hv-acopian-p030hp2-diagram.png" width="1600" height="677" alt="Labeled cross-section of the Acopian connector: brass contact, thin-wall plastic tube, inner connector, outer clamp, high voltage wire, and power supply body"></a>
+<figcaption>Cross-section of the connector seated in the supply.</figcaption></figure>
+<dl class="specs">
+<div><dt>Insulating tube</dt><dd>The outer tube of a classic round Bic pen. It is the right diameter to slide into the connector, and it is essentially free.</dd></div>
+<div><dt>Contact</dt><dd>A brass pipe fitting turned down to press smoothly into the pen tube, with a small shoulder so it can't slide all the way in. It presses against a spring at the bottom of the socket.</dd></div>
+<div><dt>Wire</dt><dd>Double-insulated, high voltage rated wire, soldered directly to the brass, which takes solder easily.</dd></div>
+<div><dt>Inner connector</dt><dd>Resin 3D printed and epoxied to the pen tube. It gives the clamp a shoulder to press on and provides strain relief for the wire.</dd></div>
+<div><dt>Outer clamp</dt><dd>Resin 3D printed. It threads onto the supply and holds the assembly firmly in place. The knurled grip was added with CNC Kitchen's <a href="https://bumpmesh.com/">BumpMesh</a>, the easiest way I've found to texture a printed part.</dd></div>
+</dl>
+<div class="photo-row">
+<figure style="--r:3.39"><a href="../images/hv-acopian-p030hp2-connector.jpg"><img src="../images/hv-acopian-p030hp2-connector.jpg" width="1600" height="472" alt="Finished Acopian connector: pen tube with brass tip, printed inner connector, and knurled clear clamp"></a><figcaption>The finished connector</figcaption></figure>
+</div>
+<figure class="narrow"><a href="../images/hv-acopian-p030hp2-connector-solder-end.jpg"><img src="../images/hv-acopian-p030hp2-connector-solder-end.jpg" width="1600" height="920" alt="Solder joint between the HV wire and brass contact"></a><figcaption>Wire soldered to the brass contact</figcaption></figure>
+<p><a href="https://cad.onshape.com/documents/acf3cf6e678863eaeb1c8d78/w/cce4e360e8984d14e549b61c/e/ca2fb1bf199801af8f5ba4f7">Acopian connector CAD (Onshape)</a></p>
+
+<h2 id="glassman">Glassman PS/MK20P03.7</h2>
+<figure class="narrow"><a href="../images/hv-glassman-mk20p037-rear.jpg"><img src="../images/hv-glassman-mk20p037-rear.jpg" width="1600" height="1200" alt="Rear panel of the Glassman PS/MK20P03.7"></a><figcaption>Rear panel</figcaption></figure>
+<p>Next was the Glassman, a 20 kV, 3.7 mA supply. It uses a nearly identical connector, but the contact spring sits much deeper behind the panel.</p>
+<p>My first version reused the Acopian design with two pen tubes joined end to end to reach the deeper contact. It worked, but a single reusable plastic straw turned out to be a better solution. Otherwise the two designs are identical.</p>
+<div class="photo-row">
+<figure style="--r:3.63"><a href="../images/hv-glassman-mk20p037-connector.jpg"><img src="../images/hv-glassman-mk20p037-connector.jpg" width="1600" height="441" alt="Finished Glassman connector made from an orange reusable straw"></a><figcaption>The finished connector, built on a reusable straw</figcaption></figure>
+</div>
+<p><a href="https://cad.onshape.com/documents/327fa173c05681e10e90e74a/w/a3c87772faca9987a337c4ce/e/19ac21bcbc3a355a6e805091">Glassman connector CAD (Onshape)</a></p>
+
+<h2 id="power-designs">Power Designs 1556B</h2>
+<div class="photo-row">
+<figure style="--r:2.52"><a href="../images/hv-pd-1556b-front.jpg"><img src="../images/hv-pd-1556b-front.jpg" width="1600" height="636" alt="Front panel of the Power Designs 1556B"></a><figcaption>Front panel</figcaption></figure>
+<figure style="--r:1.74"><a href="../images/hv-pd-1556b-panel-mount-connectors.jpg"><img src="../images/hv-pd-1556b-panel-mount-connectors.jpg" width="1600" height="918" alt="Panel-mount HV connectors on the rear of the Power Designs 1556B"></a><figcaption>HV outputs</figcaption></figure>
+</div>
+<p>This supply is a beast: positive or negative output, adjustable from 0 to 6000 V in 1 V steps, at up to 20 mA. Its connector is completely different from the other two. It is a mil-spec connector with a 1-1/8-18 external thread, a locating key, and a female pin in the center, so the pen-tube design wouldn't work here.</p>
+
+<h3>Design</h3>
+<figure class="diagram narrow"><a href="../images/hv-pd-1556b-design.png"><img src="../images/hv-pd-1556b-design.png" width="1529" height="901" alt="Labeled cross-section of the Power Designs connector: brass contact, inner housing, outer housing, outer clamp, high voltage wire, and power supply body"></a>
+<figcaption>Cross-section of the connector seated in the supply.</figcaption></figure>
+<dl class="specs">
+<div><dt>Brass contact</dt><dd>A turned brass pin sized for a tight slip fit in the female socket to ensure good contact. The back end is machined into a solder cup for the wire.</dd></div>
+<div><dt>Inner housing</dt><dd>Fits around the center boss of the panel connector, with a slot for the locating key.</dd></div>
+<div><dt>Outer housing</dt><dd>Encloses the wire and contact, allows the metal parts to be potted for HV insulation, and serves as strain relief.</dd></div>
+<div><dt>Joint</dt><dd>The two housings meet on a tapered cylindrical surface that locates them and provides glue area. They are bonded with two-part epoxy.</dd></div>
+<div><dt>Outer clamp</dt><dd>Bears on the shoulder of the outer housing and threads onto the supply, holding the whole assembly onto the connector.</dd></div>
+</dl>
+<div class="photo-row">
+<figure style="--r:1.69"><a href="../images/hv-pd-1556b-connector-soldered.jpg"><img src="../images/hv-pd-1556b-connector-soldered.jpg" width="1600" height="945" alt="Wire soldered into the brass pin"></a><figcaption>Soldered</figcaption></figure>
+<figure style="--r:1.78"><a href="../images/hv-pd-1556b-connector-pre-epoxy.jpg"><img src="../images/hv-pd-1556b-connector-pre-epoxy.jpg" width="1600" height="898" alt="Connector parts before epoxy"></a><figcaption>Before epoxy</figcaption></figure>
+<figure style="--r:1.90"><a href="../images/hv-pd-1556b-connector-assembled.jpg"><img src="../images/hv-pd-1556b-connector-assembled.jpg" width="1600" height="842" alt="Assembled Power Designs connector with knurled clear clamp"></a><figcaption>Assembled</figcaption></figure>
+</div>
+<p><a href="https://cad.onshape.com/documents/76b77ca9cafc338e2aa9c841/w/0de8550fe92d7f48137478f5/e/d3e85bbed8eacb8559db6033">Power Designs connector CAD (Onshape)</a></p>
+
+<h2>Testing and results</h2>
+<p>All three connectors held their supply's maximum voltage (30 kV, 20 kV, and 6 kV) for more than 10 minutes with no measurable leakage current. Each one cost less than $2 in materials, compared with more than $50 for a new connector from the manufacturer.</p>
+
+<h2>Files</h2>
+<p>The CAD for all three connectors is public on Onshape.</p>
+<ul>
+<li><a href="https://cad.onshape.com/documents/acf3cf6e678863eaeb1c8d78/w/cce4e360e8984d14e549b61c/e/ca2fb1bf199801af8f5ba4f7">Acopian P030HP2 connector</a></li>
+<li><a href="https://cad.onshape.com/documents/327fa173c05681e10e90e74a/w/a3c87772faca9987a337c4ce/e/19ac21bcbc3a355a6e805091">Glassman PS/MK20P03.7 connector</a></li>
+<li><a href="https://cad.onshape.com/documents/76b77ca9cafc338e2aa9c841/w/0de8550fe92d7f48137478f5/e/d3e85bbed8eacb8559db6033">Power Designs 1556B connector</a></li>
+</ul>
+</article>
+</main>
+<footer><p><a href="../index.html#projects">&larr; All projects</a></p></footer>
+</body>
+</html>
