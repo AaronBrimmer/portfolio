@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROJECT TITLE | Aaron Brimmer</title>
+<link rel="stylesheet" href="../style.css">
+<script data-goatcounter="https://aaronbrimmer.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+<a class="site-name" href="../index.html">Aaron Brimmer</a>
+<nav>
+<a href="../index.html#about">Formlabs</a>
+<a href="../index.html#grad-school">Research</a>
+<a href="../index.html#projects">Projects</a>
+<a href="../index.html#resume">Resume</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</header>
+<main>
+<a class="back" href="../index.html#projects">&larr; All projects</a>
+<article>
+<h1>PROJECT TITLE</h1>
+<p><em>One-line hook in italics, shown in muted grey.</em></p>
+
+<!-- HERO (optional): the single best photo, cropped to 2:1 -->
+<figure class="hero"><a href="../images/PREFIX-best.jpg"><img src="../images/PREFIX-best.jpg" width="1600" height="1200" alt="Describe the photo"></a>
+<figcaption>Short caption.</figcaption></figure>
+
+<!-- STATS (optional): 2 to 4 headline numbers the user actually gave you -->
+<div class="stats">
+<div><strong>3</strong><span>what it counts</span></div>
+<div><strong>&lt;$2</strong><span>per part</span></div>
+<div><strong>&gt;30&nbsp;kV</strong><span>tested</span></div>
+</div>
+
+<p>Intro paragraph: the problem and why it mattered.</p>
+
+<!-- COMPARISON TABLE (optional): when the project covers several variants -->
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>Item</th><th>Spec</th><th>Solution</th></tr></thead>
+<tbody>
+<tr><td><a href="#section-id">Variant A</a></td><td>...</td><td>...</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="section-id">Section heading</h2>
+<p>Text.</p>
+
+<!-- PHOTO ROW: photos side by side at one shared height.
+     --r is each photo's width / height (printed by resize_photos.py).
+     Aim for a row height of roughly 150-300 px on an 840 px column:
+     row height ~= 840 / (sum of --r). One wide photo (r >= 2.5) can sit alone. -->
+<div class="photo-row">
+<figure style="--r:2.91"><a href="../images/PREFIX-a.jpg"><img src="../images/PREFIX-a.jpg" width="1600" height="550" alt="..."></a><figcaption>Caption</figcaption></figure>
+<figure style="--r:0.95"><a href="../images/PREFIX-b.jpg"><img src="../images/PREFIX-b.jpg" width="1522" height="1600" alt="..."></a><figcaption>Caption</figcaption></figure>
+</div>
+
+<!-- NARROW: a tall or square photo on its own, capped at 560 px wide -->
+<figure class="narrow"><a href="../images/PREFIX-c.jpg"><img src="../images/PREFIX-c.jpg" width="1600" height="1200" alt="..."></a><figcaption>Caption</figcaption></figure>
+
+<h3>Design</h3>
+<!-- DIAGRAM: CAD section views and labeled drawings get a white card. Add "narrow" if it is not very wide. -->
+<figure class="diagram"><a href="../images/PREFIX-diagram.png"><img src="../images/PREFIX-diagram.png" width="1600" height="677" alt="Labeled cross-section of ..."></a>
+<figcaption>Caption.</figcaption></figure>
+
+<!-- PART LIST: term on the left, description on the right -->
+<dl class="specs">
+<div><dt>Part name</dt><dd>What it is and why.</dd></div>
+</dl>
+
+<p><a href="CAD URL">Part name CAD (Onshape)</a></p>
+
+<h2>Testing and results</h2>
+<p>Only results the user stated.</p>
+
+<h2>Files</h2>
+<p>The CAD for this project is public on Onshape.</p>
+<ul>
+<li><a href="CAD URL">Part name</a></li>
+</ul>
+</article>
+</main>
+<footer><p><a href="../index.html#projects">&larr; All projects</a></p></footer>
+</body>
+</html>
